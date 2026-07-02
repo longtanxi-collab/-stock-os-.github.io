@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.agents/
+.vercel/
+*.log
+.env
+.env.local
+tsconfig.tsbuildinfo
+dev-server.log
+dev-server.err.log
